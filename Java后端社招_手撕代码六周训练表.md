@@ -61,9 +61,9 @@
 - [x] 第 1 天　[102 二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/description/)　为什么本层开始时要记下队列长度？试空树和单边树。
 - [x] 第 2 天　[236 二叉树的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/description/)　用一句话定义每次递归的返回值。如果其中一个节点可能不存在，如何处理？
 - [x] 第 3 天　[200 岛屿数量](https://leetcode.cn/problems/number-of-islands/description/)　什么时候标记已访问？原网格不能改时怎么办？极深的路径怎样避开递归栈限制？
-- [ ] 第 4 天　[207 课程表](https://leetcode.cn/problems/course-schedule/description/)　用一个独立节点加一组循环依赖测试。怎样进一步返回一种合法的修课顺序？
+- [x] 第 4 天　[207 课程表](https://leetcode.cn/problems/course-schedule/description/)　用一个独立节点加一组循环依赖测试。怎样进一步返回一种合法的修课顺序？
 - [ ] 第 5 天　[Java 实现 4 · 有界阻塞队列](#java-4)。先写最小可运行版，再答追问。
-- [ ] 第 6 天　[打开盲测 4](https://leetcode.cn/problems/search-in-rotated-sorted-array/description/)。用下方记录表打分。
+- [x] 第 6 天　[打开盲测 4](https://leetcode.cn/problems/search-in-rotated-sorted-array/description/)。用下方记录表打分。
 
 ### 第 5 周 · 栈与回溯
 
