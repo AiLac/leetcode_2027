@@ -67,8 +67,8 @@
 
 ### 第 5 周 · 栈与回溯
 
-- [ ] 第 1 天　[20 有效的括号](https://leetcode.cn/problems/valid-parentheses/description/)　`([)]` 的左右括号数量相同，为什么仍然非法？试只有一个右括号。
-- [ ] 第 2 天　[739 每日温度](https://leetcode.cn/problems/daily-temperatures/description/)　用 `[70,70,71]` 说明相等温度的处理。为什么总操作次数是线性的？
+- [x] 第 1 天　[20 有效的括号](https://leetcode.cn/problems/valid-parentheses/description/)　`([)]` 的左右括号数量相同，为什么仍然非法？试只有一个右括号。
+- [x] 第 2 天　[739 每日温度](https://leetcode.cn/problems/daily-temperatures/description/)　用 `[70,70,71]` 说明相等温度的处理。为什么总操作次数是线性的？
 - [ ] 第 3 天　[46 全排列](https://leetcode.cn/problems/permutations/description/)　每个递归分支结束后恢复什么？为什么不能把同一个可变列表反复加入结果？
 - [ ] 第 4 天　[39 组合总和](https://leetcode.cn/problems/combination-sum/description/)　同一个数可重复选，如何避免把 `[2,3]` 和 `[3,2]` 都计入？
 - [ ] 第 5 天　[Java 实现 5 · 合并并发查询](#java-5)。先写最小可运行版，再答追问。
