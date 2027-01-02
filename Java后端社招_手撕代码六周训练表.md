@@ -69,15 +69,15 @@
 
 - [x] 第 1 天　[20 有效的括号](https://leetcode.cn/problems/valid-parentheses/description/)　`([)]` 的左右括号数量相同，为什么仍然非法？试只有一个右括号。
 - [x] 第 2 天　[739 每日温度](https://leetcode.cn/problems/daily-temperatures/description/)　用 `[70,70,71]` 说明相等温度的处理。为什么总操作次数是线性的？
-- [ ] 第 3 天　[46 全排列](https://leetcode.cn/problems/permutations/description/)　每个递归分支结束后恢复什么？为什么不能把同一个可变列表反复加入结果？
-- [ ] 第 4 天　[39 组合总和](https://leetcode.cn/problems/combination-sum/description/)　同一个数可重复选，如何避免把 `[2,3]` 和 `[3,2]` 都计入？
+- [x] 第 3 天　[46 全排列](https://leetcode.cn/problems/permutations/description/)　每个递归分支结束后恢复什么？为什么不能把同一个可变列表反复加入结果？
+- [x] 第 4 天　[39 组合总和](https://leetcode.cn/problems/combination-sum/description/)　同一个数可重复选，如何避免把 `[2,3]` 和 `[3,2]` 都计入？
 - [ ] 第 5 天　[Java 实现 5 · 合并并发查询](#java-5)。先写最小可运行版，再答追问。
 - [ ] 第 6 天　[打开盲测 5](https://leetcode.cn/problems/binary-tree-right-side-view/description/)。用下方记录表打分。
 
 ### 第 6 周 · 动态规划
 
-- [ ] 第 1 天　[53 最大子数组和](https://leetcode.cn/problems/maximum-subarray/description/)　说明“必须以当前位置结束”和“截至当前位置最优”的区别。测试全负数。
-- [ ] 第 2 天　[198 打家劫舍](https://leetcode.cn/problems/house-robber/description/)　如果只保留两个变量，更新顺序会不会覆盖旧值？试 `[2,1,1,2]`。
+- [x] 第 1 天　[53 最大子数组和](https://leetcode.cn/problems/maximum-subarray/description/)　说明“必须以当前位置结束”和“截至当前位置最优”的区别。测试全负数。
+- [x] 第 2 天　[198 打家劫舍](https://leetcode.cn/problems/house-robber/description/)　如果只保留两个变量，更新顺序会不会覆盖旧值？试 `[2,1,1,2]`。
 - [ ] 第 3 天　[322 零钱兑换](https://leetcode.cn/problems/coin-change/description/)　不可达用什么值表示？试 `[2]` 凑 3，再试金额 0。
 - [ ] 第 4 天　[300 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/description/)　先写出 O(n²) 的状态定义，再考虑优化。严格递增改成非递减时，重复值怎样处理？
 - [ ] 第 5 天　[Java 实现 6 · 额度占用与释放](#java-6)。先写最小可运行版，再答追问。
